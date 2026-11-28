@@ -19,7 +19,7 @@
 2. Fichas narrativas: [Argon](../07-personagens/argon.md), [Malakor](../07-personagens/malakor.md) e [dinâmica da dupla](../07-personagens/argon-e-malakor-dinamica.md).
 3. Manuscrito de trabalho *O_Corvo_e_Tractoniano_Manuscrito_Integral_ate_XIX.md*, capítulos I–XIX, disponível nos arquivos do projeto. **Atenção:** essa versão contém passagens editoriais reconstruídas para XV e XVI, não os respectivos originais integrais.
 4. [Capítulo XX — As Linhas da Ruptura, edição paralela](../08-esbocos/Capitulo_XX_As_Linhas_da_Ruptura_Edicao_Paralela_Para_Aprovacao.md), versão de trabalho, em especial seções VII, IX, XI, XVII, XXI, XXIV–XXVIII.
-5. Arquivo anexado *Capitulo_XXI_O_Direito_de_Regressar_Parte_I.md*, versão de trabalho, 14 seções descritas no acompanhamento editorial: recepção, audiência e continuação das contrapropostas. **[O] Nesta rodada a extração direta integral do anexo XXI não pôde ser reconfirmada; antes de modificar passagens literais, reabrir o arquivo e conferir a redação.** Não apagar a Parte I sem motivo.
+5. Arquivo anexado *Capitulo_XXI_O_Direito_de_Regressar_Parte_I.md*, versão de trabalho, 14 seções descritas no acompanhamento editorial: recepção, audiência e continuação das contrapropostas. **[T] Verificada a Parte I integralmente no arquivo anexado nesta revisão: seções I–XIV, da autorização ao trabalho conjunto na sala de leitura.** Preservar sua redação; correções pontuais exigem comparação linha a linha, nunca reiniciar a cena da chegada.
 6. [Interlúdio — Das Coisas Que Obrigam](../08-esbocos/Argon_Malakor_Interregno_Das_Coisas_Que_Obrigam.md), experimental, não integrado: investigações de promessa, consentimento, testemunho, instituições e obrigações intergeracionais.
 7. Conto de origem [Crônicas de Argon](../00-fontes/conto-cronicas-de-argon.txt), base para a primeira vida, Lyra, o Príon e Malakor. A obra NÃO absolve essas ações por causa do casamento ou da guerra posterior.
 8. Rascunho *A_Guerra_dos_Dois_Reis_Manuscrito_Consolidado.pdf*, disponível nos arquivos do projeto. Sua abertura ainda situa casamento no prólogo e quitação no capítulo I; **[A] isso deve ser migrado/revisado após a nova conclusão do Livro I**. Não tomar a ordem antiga como válida depois da revisão.
@@ -87,7 +87,7 @@ Cânone explícito do autor > eventos do manuscrito aceito > versão de trabalho
 
 **[T] No fim do XX, Argon busca autorização formal para voltar; Edmundo prepara uma resposta.** O retorno deve respeitar protocolo e salvo-conduto; não implica admissão da Casa.
 
-**[O] A Parte I do XXI foi entregue separadamente e requer conferência literal antes de qualquer inserção ou revisão.** Não sobrescrever cenas nem antecipar conclusões sem abrir o anexo.
+**[T] A Parte I do XXI foi reaberta integralmente na revisão subsequente; compreende seções I–XIV.** Continua terminando sem quitação, reconhecimento hereditário ou novo contrato militar. Não sobrescrever a estrutura preservada.
 
 ---
 
@@ -305,7 +305,7 @@ A Casa não apaga o Príon Arcano, os experimentos da primeira vida, o uso do co
 
 ## Alertas de incongruência já identificados
 
-- **XXI anexado não extraído integralmente nesta rodada:** antes de escrever continuação literal, reabrir o documento e conferir se alguma etapa desta proposta já está escrita.
+- **XXI Parte I lido integralmente:** preservar seções I–XIV e verificar apenas as correções pontuais antes da continuação; esta edição do mapa não modifica o capítulo literário.
 - **XV–XVI com reconstruções editoriais:** não citar reconstrução como se fosse o original integral preservado.
 - **Prazo de sete dias:** falta fixação verificável do dia exato do recebimento e da oferta eficaz; não inventar suspensão automática.
 - **Quitação versus Casa:** separar juridicamente; Argon pode colaborar para obter quitação sem transformar uma pretensão em obrigação não constituída.
@@ -331,3 +331,70 @@ Malakor reconhece o valor de uma instituição construída com consentimentos qu
 **Resultado final deliberado [A]: quitação, Casa do Corvo, casamento. Processo a escrever [P]: pressões militares, rearranjo de facções, custos de Aldemar, escolhas institucionais e conflito íntimo sem absolvição.**
 
 **Fim do mapa de trabalho.**
+
+
+---
+
+# XII. Atualização de continuidade — abertura efetiva do XXI, exigência de Airon e arco conjugal
+
+**Atualização de leitura:** a Parte I do arquivo `Capitulo_XXI_O_Direito_de_Regressar_Parte_I.md` foi conferida integralmente (14 seções). Esta seção corrige as notas anteriores que ainda indicavam inspeção pendente. O capítulo literário NÃO foi modificado.
+
+## A abertura EXISTE e deve ser preservada [T]
+
+1. **I — A autorização:** mensagem de Lucien, exame político e jurídico de Edmundo, Henrik, rainha, Aldric, Berengar e Lissandra; resposta acompanhada dos doze artigos; salvaguardas de ingresso. Não há autorização para tropas nem compromisso militar novo.
+2. **II — O significado de um regresso:** rumor da volta, Roderic e Mathias entre aristocratas, Armand e transportes, divergência dos arcanistas, e Berengar com Henrik examinando perdas da guerra. Cada núcleo mantém postura anterior.
+3. **III — O instrumento do rei:** Argon recebe salvo-conduto e os doze artigos na propriedade de Lucien; Malakor identifica as cláusulas sucessórias e proteção dos descendentes, sem falar publicamente de Airon; preparam contrapropostas.
+4. **IV–V — A égua chamada Noite / Aquilo que um engenheiro ainda sabe fazer:** Layla, presente anterior de Argon ao barão, emprestada mediante acordo, e preparação estética/técnica da montaria. A exibição é intencional, sem atribuir invencibilidade.
+5. **VI–VIII — A estrada para Cinzália / Os portões / O pátio do rei:** Argon viaja com Layla e Malakor, passa pela entrada autorizada e não se teletransporta arbitrariamente ao palácio; o General do Sultão é reconhecível pela aparência, não por superpoderes novos.
+6. **IX–XI — A aparência de uma decisão / A Casa que ainda não existe / O prazo de Aldemar:** diálogo público com Henrik e Edmundo, contrapropostas aos artigos e leitura da exigência de sete dias; Argon não promete abandonar Avarn, mas distingue cooperação voluntária e quitação válida.
+7. **XII — A eficiência dos sentimentos:** Henrik insiste no possível viés de Lissandra; Argon admite que o afeto influencia escolhas, sem convertê-lo em imunidade contra os riscos. Malakor participa mais do que em futura continuação; conservar sua resposta irônica sobre ajudar um «amigo» como evasão, não amizade formal.
+8. **XIII — O que permaneceu sem assinatura:** encerramento sem quitação, reconhecimento da Casa, mobilização militar ou casamento. Pequeno erro nominal: `Henrique` em lugar de `Henrik` deve ser corrigido em revisão textual localizada.
+9. **XIV — Aquilo que fizeram separados:** reencontro afetuoso, relato dos estudos de pactos, discussões sobre Henrik e rainha, reconhecimento da pluralidade de motivos, início de trabalho conjunto sobre representação e decisões dos futuros fundadores. O final cria o gancho de continuidade institucional; **a cena XV deve avançar a partir desse trabalho**, sem nova chegada ou repetição da audiência.
+
+## Airon, verdade e consentimento: a distinção de três camadas
+
+**[A] O autor ratificou que a exigência atribuída a Airon envolve que Lissandra e os descendentes, quando tiverem maturidade, conheçam integralmente a história de Argon.** A exigência sugere que conhecer a quem se vinculam pode importar à estrutura pretendida. **Não prova que Airon queira benevolência, devoção, consciência moral, liberdade irrestrita ou uma forma jurídica de consentimento idêntica à humana.**
+
+**[T] O manuscrito já narrou a revelação essencial a Lissandra**, incluindo duas vidas, Príon, ocupação de corpo infantil de origem alheia, incerteza sobre a consciência anterior, abandono da família do menino e atos cruéis. Ela já reagiu moralmente, mostrou repulsa e continuou a examinar uma possibilidade de compromisso. Fontes: manuscrito I–XIX, capítulo da conversa privada, aproximadamente linhas 11510–12400. **Nunca reapresentar essas revelações como surpresa futura para Lissandra.** Ela pode reinterpretá-las e descobrir detalhes ainda não ditos, desde que identificados com precisão.
+
+**[T] O texto original explica explicitamente que três descendentes devem ser reconhecidos, criados e conhecer a história quando suficientemente maduros, sem serviço, culto ou cessão automática de almas.** [A] A exigência adicional sobre a esposa é reafirmada pelo autor; manter distinção entre o que Airon literalmente declarou em uma versão e o compromisso ético-informacional que Argon e Lissandra assumiram na narrativa. **[O] Reconciliar depois a formulação exata da exigência em todas as versões da primeira aparição de Airon.**
+
+**[T] Lissandra preserva segredo perante Edmundo, a rainha e Henrik sobre as duas vidas e a condição dos descendentes, mas recusa mentir sobre obrigações ocultas que afetem Tracton.** Os familiares conhecem acusações militares e o perigo histórico do Corvo, NÃO automaticamente o Príon nem os detalhes secretos de Airon. As tensões de legitimidade pública da Casa podem ocorrer sem exposição desses segredos.
+
+**[A] Malakor considera plausível que o elemento voluntário e informado tenha importância para o mecanismo de reconhecimento que Airon deseja.** Portanto, prefere não atrapalhar a lenta diplomacia humana: casamento consentido, vontade de Lissandra, legitimidade jurídica da Casa e descendência sem sujeição automática podem ter propriedades cuja reprodução coercitiva é incerta. Esta é hipótese cautelosa, **não conhecimento superior confirmado**.
+
+**[P] Na continuação, não dar a Malakor nova palestra sobre contratos:** a Parte I já contém sua análise de alternativas. Basta um olhar, uma objeção técnica diante de ambiguidade material ou uma conversa reservada e breve sobre temporalidade; ele sabe que o restante depende principalmente das escolhas de Argon e Lissandra.
+
+## Dinâmica da aproximação: política ↔ intimidade ↔ reputação [A/P]
+
+**Premissa:** ambos já declararam sentimentos e já tiveram intimidade física. O XXI não narra «primeiro amor» ou uma conversão repentina de dois estranhos em amantes. Narra aumento de convivência, naturalidade, preferências conjugais e concentração de atenção recíproca.
+
+**A causalidade é dupla:** as negociações os obrigam a trabalhar juntos, produzem cansaço e desentendimento; as horas de prazer e descanso juntos geram vínculo que não é redutível à negociação. Um jantar divertido NÃO precisa render voto político. O efeito político aparece quando terceiros percebem intimidade e presumem interesse excessivo ou parcialidade.
+
+**Pequenas marcas possíveis, distribuídas e não todas empilhadas:** Argon mantém cabelos presos por gosto de Lissandra; ela conhece quantidade e tipos de comida que prefere; pergunta se ele almoçou; um tratamento «minha senhora» escapa com naturalidade, sem virar declaração pública; escolhas de vinho mais frequentes; os criados notam que a princesa fica mais tempo na residência; pequenos gestos de cuidado; piadas que só eles entendem. Malakor reconhece as preferências, mas não serve de narrador de cada afeto.
+
+**Mundo privado:** sabores, receitas, livros, música, poemas, histórias e objetos recolhidos nas viagens, ilusões por puro encanto, formas animais (inclusive tigre branco) por curiosidade fenomenológica de Argon e admiração estética de Lissandra, mansão e memórias familiares. Em muitas cenas, nada «útil» acontece.
+
+**Rumor e risco:** a corte percebe convivência e não exige interrogatório público sobre a «pureza» da princesa, devido à ameaça militar, ao valor da negociação e ao poder dos envolvidos. Adversários podem explorar suspeitas de *viés decisório e conflito de interesses* em vez de acusação sexual direta. Não afirmar que todo político realmente sabe o conteúdo íntimo; boato não é prova. **Lissandra já perdeu competência de ratificação e não pode obtê-la silenciosamente.**
+
+**A rainha** observa indícios, visita o casal sob cobertura administrativa e procura reduzir danos protocolares. Atua como mãe e mediadora entre Edmundo, Henrik e Lissandra. **Ela sabe da proximidade, não necessariamente dos segredos metafísicos.** Felicidade materna e temor racional convivem.
+
+**Fidelidade:** o casal já discutiu o tema; novas cenas devem aprofundar ciúme, desejos e exclusividade escolhida, não repetir o debate como novidade. A escolha de monogamia não é prova de que Argon deixou de reconhecer beleza/desejar outras pessoas nem garantia ontológica de renúncia eterna; é compromisso concreto.
+
+**Gravidez futura:** a concepção ocorrerá dentro do Livro I sem noite «marcada» como fecundação pelo narrador; o segundo livro trará a descoberta. A gravidez não absolverá atos militares nem converterá Lissandra em esposa inativa.
+
+## Duas perspectivas internas que amadurecem juntas
+
+**Argon:** suspeita, sem certeza, que crescerá arcana e ontologicamente o suficiente para preservar a consciência muito além dos oitenta anos. Pode projetar a possibilidade de sobreviver a Lissandra, filhos e sucessores, talvez ao próprio nome cultural da Casa. A hipótese de 40–50 anos conjugais valer menos em tempo cronológico relativo **não** significa valer menos em intensidade afetiva; densidade temporal e proporção cronológica diferem. A lembrança de Lyra é possível, mas não como romance inocente: a relação histórica inclui assimetria, dependência, coação e experimentos.
+
+**Lissandra:** sabe quem é Argon em aspectos que sua família ignora. Já escolheu permanecer em negociação após ouvir sua história horrível. Sua bondade foi demonstrada na ajuda a refugiados antes da Casa e do romance; o dilema consiste em desejar e amar um homem que, se conhecido primeiramente apenas pelo passado militar e arcano, talvez julgasse de forma muito mais severa. **Ela não precisa absolver para amar; tampouco precisa apagar seu julgamento para construir a relação.** O segundo livro intensificará essa contradição quando presenciar diretamente o General do Sultão.
+
+**Espelho estrutural:** Argon imagina a finitude das pessoas que deseja preservar; Lissandra imagina o mal que a mesma pessoa amada ainda pode produzir. Os dois aprendem algo desconfortável sobre o que escolhem, sem o transformar em discurso explicativo simétrico.
+
+## Continuação imediata após a seção XIV [P]
+
+- **XV–XVI:** a sala de leitura se converte em versões de emendas apresentadas a Aldric e terceiros; em paralelo, envio/verificação temporal da oferta a Aldemar e derrota ou revés concreto de Tracton. A Parte I já apresentou o ultimato, NÃO a compensação final.
+- **Na sequência:** a família real debate competência e sucessão; facções e comerciantes pedem condições; Lissandra coordena apoios sem poder ratificar; Mathias tenta usar a emergência contra prerrogativas de Edmundo; Roderic não some nem vira seu cúmplice automático.
+- **Entre sessões, sem alternância mecânica:** a convivência de Argon e Lissandra cresce. Rainha observa padrões e cria cobertura polida. Uma cena de tigre branco e outra de partilha de experiências estéticas cabem aqui, com função própria.
+- **Quitação eficaz:** Aldemar obtém vantagens táticas relevantes e reconhecimento limitado da interferência tractoniana nas mortes de seus irmãos. Não presume paz, cessão sem dor civil ou serviço militar de Argon a Tracton.
+- **Casa e casamento:** instrumentos ratificados e celebração quando juridicamente possível; ninguém esquece Orven, nem as ambições de Mathias, nem a família deixa de se preocupar.
