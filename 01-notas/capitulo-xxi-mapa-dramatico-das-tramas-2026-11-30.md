@@ -65,6 +65,18 @@ Argon começa a imaginar sobreviver à esposa, aos filhos e a descendentes de um
 
 # 3. Documento de Aldemar: vitória material e rendição moral limitada
 
+### Verificação textual do prazo (30/11/2026) [F]
+
+**Confirmado na seção XV do Capítulo XX:** Aldemar concede sete dias *contados do recebimento* para Tracton **apresentar uma proposta formal de compensação acompanhada de garantias exequíveis**. A carta declara expressamente que **examinar a proposta não equivale a aceitá-la**. **Não há obrigação de a quitação inteira estar assinada, executada ou eficaz dentro desses sete dias.**
+
+**Confirmado no fim do XX:** Edmundo envia correspondência preliminar prometendo negociar e responder no prazo, mas declara que **não possui ainda oferta suficiente**. Essa carta não deve ser tratada automaticamente como a proposta formal exigida.
+
+**Confirmado na seção XI da Parte I do XXI:** Argon pergunta quando a carta foi recebida; Aldric responde «no quarto dia após sua partida». Argon adverte que a resposta preliminar pode ser julgada insuficiente. A mera discussão não suspende direito contratual de Avarn.
+
+**Condição obrigatória para a continuação:** fixar o calendário, verificar a duração das viagens e mostrar o envio/recebimento da proposta substancial. Se o prazo tiver expirado, dramatizar consequência contratual e a decisão eventual de Aldemar de continuar a negociar, sem inventar prorrogação tácita.
+
+**Separação de arcos definida pelo autor:** a quitação terá seu próprio processo completo (oferta, barganha, concessões estratégicas, reconhecimento da culpa de Tracton, garantias, eficácia), com guerra em curso. **Somente após sua conclusão o conflito político principal migra para a ratificação definitiva da Casa**, seguido do casamento; cenas de convívio do casal e preparativos podem ocorrer em paralelo desde antes sem confundir as decisões jurídicas.
+
 ## 3.1. A exigência anterior não desaparece
 [F] O acordo anteriormente apresentado por Aldemar incluía demanda de **dobro da remuneração militar**, mais direitos sobre Orven, passagens, pedágios, senhorios, indenizações e condições de fortificação. O XX fixou **sete dias desde o recebimento para apresentar proposta formal**, sem suspensão tácita de obrigações.
 
